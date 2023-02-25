@@ -1,3 +1,2 @@
-Welcome to the AirBnB wiki!
-
+## AirBnB Wiki
 
